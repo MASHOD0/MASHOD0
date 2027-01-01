@@ -1,15 +1,98 @@
 
 # ```Hello, World!```
-I am Mashhood Alam , I am in my sophmore year Studying Computer Science and Engineering in Dayananda Sagar College of Engineering .
+ 
+```console
+$ kubectl get engineer mashhood -o wide
+NAME       READY   STATUS    ROLES          AGE   NODE
+mashhood   1/1     Running   sre,devops     2y    bengaluru
+```
+ 
+I'm a DevOps / Site Reliability Engineer II at **HashedIn by Deloitte** in Bengaluru, India. I work on Kubernetes platforms, CI/CD, disaster recovery and observability.
+ 
+### 🚀 What I've worked on
+ 
+- ☸️ **Platform engineering:** led DevOps for an 80+ microservice AI platform on AKS, across six environments
+- 🔁 **Disaster recovery:** built active-active, cross-region DR on Azure, proven in regular recovery drills
+- 📦 **CI/CD and supply chain:** pipelines in GitHub Actions and Tekton, a registry migration from ACR to JFrog, and CVE-free production pipeline images
+- 🤖 **Developer tooling:** MCP servers, agentic workflows, and Alert-as-Code tooling that generates Terraform for Grafana alerts
+- 🐛 **Open source:** found a bug in the git auth module of the [Konveyor](https://github.com/konveyor) / MTA operator and proposed the fix to Red Hat
+ 
+### 🛠️ Tech stack
+ 
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/go/go-original.svg" alt="Go" title="Go" width="40" height="40">&nbsp;
+      <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" title="Bash" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40">&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Containers and IaC</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40">&nbsp;
+      <img src="https://cdn.simpleicons.org/redhatopenshift/EE0000" alt="OpenShift" title="OpenShift" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/rancher/rancher-original.svg" alt="Rancher" title="Rancher" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">&nbsp;
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/helm/7AA7FF"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/helm/helm-original.svg" alt="Helm" title="Helm" width="40" height="40"></picture>&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/ansible/ansible-original.svg" alt="Ansible" title="Ansible" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="40" height="40">&nbsp;
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/amazonwebservices/amazonwebservices-plain.svg"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="40" height="40"></picture>&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>CI/CD and security</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40">&nbsp;
+      <img src="https://cdn.simpleicons.org/tekton/FD495C" alt="Tekton" title="Tekton" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/gitlab/gitlab-original.svg" alt="GitLab CI" title="GitLab CI" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="40" height="40">&nbsp;
+      <img src="https://cdn.simpleicons.org/jfrog/40BE46" alt="JFrog" title="JFrog" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vault/vault-original.svg" alt="HashiCorp Vault" title="HashiCorp Vault" width="40" height="40">&nbsp;
+      <img src="https://cdn.simpleicons.org/snyk/8A6CFF" alt="Snyk" title="Snyk" width="40" height="40">&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Observability</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/prometheus/prometheus-original.svg" alt="Prometheus" title="Prometheus" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="40" height="40">&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/opentelemetry/opentelemetry-original.svg" alt="OpenTelemetry" title="OpenTelemetry" width="40" height="40">&nbsp;
+      <img src="https://cdn.simpleicons.org/jaeger/66CFE3" alt="Jaeger" title="Jaeger" width="40" height="40">&nbsp;
+    </td>
+  </tr>
+</table>
+ 
+Also in the toolbox: Kustomize, Doppler, Coralogix, LiteLLM, Amazon Bedrock and MCP.
+ 
+### 📜 Certifications
+ 
+- [Google Cloud Professional Cloud Architect](https://www.credly.com/badges/ce544a47-0590-42ba-9e1a-3216bb51e10d/public_url)
+- [Google Cloud Associate Cloud Engineer](https://www.credly.com/badges/e4a9e1b2-98cc-45df-98b1-881d9a298e87/public_url)
+- [Claude in Amazon Bedrock](http://verify.skilljar.com/c/yhtvubj7t23g)
+- Microsoft Azure AI-900
+ 
+### 🌱 On this GitHub
+ 
+Most of the older repositories here are from my Computer Science degree at Dayananda Sagar College of Engineering (2020–2024). Newer work will lean towards SRE, starting with [sre-practice-questions](https://github.com/MASHOD0/sre-practice-questions).
+ 
+### 📫 Get in touch
+ 
+[LinkedIn](https://linkedin.com/in/mashhood-alam) · [LeetCode](https://leetcode.com/mashhood1) · [Email](mailto:mashhoodalam001@gmail.com)
 
 ![](https://hit.yhype.me/github/profile?user_id=63853764)
-
-- 🔭 I’m currently working on many projects the main being [ProjectSearch](https://github.com/MASHOD0/ProjectSearch) and [MEEM](https://github.com/MASHOD0/MEEM)
-- 🌱 I’m currently learning data science .
-- 👯 I’m looking to collaborate on AI & ML and automation related  projects .
-- 🤔 I’m looking for help with Natural Search and Sentiment Analysis related problems in my projects .
-- 💬 Ask me about AI , Python, R and Web Scraping.
-
 ## ⚙️ &nbsp;GitHub Analytics
 <p align="center">
 <a href="https://github.com/MASHOD0">
@@ -23,40 +106,5 @@ I am Mashhood Alam , I am in my sophmore year Studying Computer Science and Engi
 -->
 ![Views](https://komarev.com/ghpvc/?username=MASHOD0)
 
-## 🛠 &nbsp;Tech Stack
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![R (Statistics)](https://img.shields.io/badge/-R-05122A?style=flat&logo=R&logoColor=276DC3)\
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20)&nbsp;
-![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)\
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![RStudio](https://img.shields.io/badge/-RStudio-05122A?style=flat&logo=rstudio)&nbsp;
-![Eclipse](https://img.shields.io/badge/-Eclipse-05122A?style=flat&logo=eclipse-ide&logoColor=2C2255)
-
-![Alt Text](https://github.com/MASHOD0/MASHOD0/blob/main/assets/programming.gif)
-## 🤝🏻 &nbsp;Connect with Me
-
-- 📫 How to reach me: my email id - mashhood2002@gmail.com 
-<a href="https://twitter.com/3lm_____">
-  <img align="left" alt="Mashhood's | Twitter" width="21px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/twitter.svg" />
-  </a>
-  <a href="https://discord.gg/39RYSTj">
-  <img align="left" alt="Mashhood's Discord" width="21px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/discord-round.svg" />
-    </a>
-
-## College Repositories
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MASHOD0&repo=DSA)](https://github.com/MASHOD0/DSA)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MASHOD0&repo=ATFL)](https://github.com/MASHOD0/ATFL)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MASHOD0&repo=OPJ)](https://github.com/MASHOD0/OPJ)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MASHOD0&repo=PIC)](https://github.com/MASHOD0/PIC)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MASHOD0&repo=DSCEWebinar)](https://github.com/MASHOD0/DSCEWebinar)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MASHOD0&repo=GraphTheory)](https://github.com/MASHOD0/GraphTheory)
 
